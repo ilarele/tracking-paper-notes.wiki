@@ -1,0 +1,19 @@
+TrackingNet
+
+LaSOT
+
+GOT-10k
+
+VOT
+* VOT16
+* VOT17 (== VOT18)
+* VOT18 (== VOT17)
+* VOT19
+
+OxUvA
+
+OTB
+
+NFS
+
+UAV123
